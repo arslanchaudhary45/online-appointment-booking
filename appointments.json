@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "created": "2026-11-20",
+    "customer": "Arslan Nasir",
+    "email": "arslan@example.com",
+    "phone": "03497988829",
+    "service": "Consultation",
+    "date": "2026-12-01",
+    "time": "10:00",
+    "status": "confirmed",
+    "code": "APT-DEMO01",
+    "notes": "Discuss portfolio website."
+  },
+  {
+    "id": 2,
+    "created": "2026-11-20",
+    "customer": "Hamza Farooq",
+    "email": "hamza@example.com",
+    "phone": "03001234567",
+    "service": "Haircut",
+    "date": "2026-12-01",
+    "time": "11:00",
+    "status": "booked",
+    "code": "APT-DEMO02",
+    "notes": ""
+  },
+  {
+    "id": 3,
+    "created": "2026-11-20",
+    "customer": "Bushra Nasir",
+    "email": "bushra@example.com",
+    "phone": "03123456789",
+    "service": "Dental Checkup",
+    "date": "2026-12-02",
+    "time": "09:00",
+    "status": "booked",
+    "code": "APT-DEMO03",
+    "notes": "Routine checkup."
+  }
+]
